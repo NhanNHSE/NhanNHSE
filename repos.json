@@ -1,0 +1,60 @@
+{
+  "owner": "NhanNHSE",
+  "repos": {
+    "bim-agent": {
+      "description": "AI agent for Vietnamese building codes (QCVN/TCVN): GraphRAG over Neo4j + Qdrant with Gemini, plus an IFC4 BIM model generator.",
+      "topics": [
+        "graphrag",
+        "rag",
+        "llm-agent",
+        "gemini",
+        "knowledge-graph",
+        "neo4j",
+        "qdrant",
+        "fastapi",
+        "bim",
+        "ifc",
+        "ifcopenshell"
+      ]
+    },
+    "Fire-and-Explosion-Warning": {
+      "description": "Real-time fire and smoke detection on NVIDIA Jetson: TensorRT YOLOv8, temporal tracking to cut false alarms, async VLM verification and email alerts with video evidence.",
+      "topics": [
+        "fire-detection",
+        "jetson",
+        "tensorrt",
+        "yolov8",
+        "edge-ai",
+        "computer-vision",
+        "vlm",
+        "docker"
+      ]
+    },
+    "Attendance-AI": {
+      "description": "Face-recognition attendance engine for edge devices: RTSP cameras, YOLOv5-Face + ArcFace on ONNX Runtime GPU, Qdrant vector search and Redis Streams workers.",
+      "topics": [
+        "face-recognition",
+        "arcface",
+        "insightface",
+        "onnxruntime",
+        "jetson",
+        "edge-ai",
+        "qdrant",
+        "redis-streams",
+        "fastapi"
+      ]
+    },
+    "Drink-Scan-Deepstream": {
+      "description": "Multi-camera detection of 12 Vietnamese beverage products with YOLOv11 on NVIDIA DeepStream 6.3 (Python bindings), built for Jetson.",
+      "topics": [
+        "deepstream",
+        "yolov11",
+        "jetson",
+        "gstreamer",
+        "object-detection",
+        "computer-vision",
+        "edge-ai"
+      ]
+    }
+  }
+}
