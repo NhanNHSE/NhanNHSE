@@ -1,0 +1,34 @@
+{
+  "source": "NhanNHSE/Attendance-AI, branch dev_ds_3",
+  "target": "NhanNHSE/Attendance-AI-DeepStream (public)",
+  "exclude": [
+    "test_faces/",
+    ".agent/",
+    ".vscode/",
+    "DeepStream-Yolo",
+    "project_context.md",
+    "STARTUP_GUIDE.md",
+    "src/README.md",
+    "models/README.md",
+    "src/configs/cameras.json",
+    "*.so"
+  ],
+  "replace": [
+    {
+      "files": "src/modules/web_dashboard/app.py",
+      "pattern": "rtsp://admin:\\*\\*\\*@192\\.168\\.1\\.x",
+      "with": "rtsp://<user>:***@<camera-ip>"
+    },
+    {
+      "files": "docker-compose.yml",
+      "pattern": "QDRANT_URL=http://192\\.168\\.\\d{1,3}\\.\\d{1,3}:6333",
+      "with": "QDRANT_URL=${QDRANT_URL:-http://localhost:6333}"
+    },
+    {
+      "pattern": "192\\.168\\.\\d{1,3}\\.\\d{1,3}",
+      "with": "localhost"
+    }
+  ],
+  "overlay": "attendance-ai-deepstream",
+  "forbid_patterns_file": "attendance-ai-deepstream.private.txt"
+}

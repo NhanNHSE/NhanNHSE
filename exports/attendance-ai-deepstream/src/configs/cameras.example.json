@@ -1,0 +1,18 @@
+{
+    "cameras": [
+        {
+            "id": 1,
+            "name": "Entrance",
+            "rtsp_url": "rtsp://<user>:<password>@<camera-ip>:554/stream1",
+            "meeting_id": 1,
+            "is_active": true
+        },
+        {
+            "id": 2,
+            "name": "Demo video file",
+            "rtsp_url": "file:///app/test_faces/demo.mp4",
+            "meeting_id": 1,
+            "is_active": false
+        }
+    ]
+}

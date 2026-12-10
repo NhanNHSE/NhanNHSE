@@ -35,9 +35,9 @@ I build AI systems that leave the notebook and run in the real world:
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/NhanNHSE/Attendance-AI">🧑‍💼 Attendance-AI</a></h3>
-      <p>Face-recognition attendance on edge devices: RTSP cameras → face detection and ArcFace embeddings → vector search, coordinated over Redis Streams.</p>
-      <code>ONNX Runtime</code> <code>InsightFace</code> <code>Qdrant</code> <code>Redis</code>
+      <h3><a href="https://github.com/NhanNHSE/Attendance-AI-DeepStream">🧑‍💼 Attendance AI</a></h3>
+      <p>Automatic office attendance from IP cameras on one Jetson: YOLOv11-face and ArcFace in a single DeepStream pipeline with NvDCF tracking, matched in Qdrant.</p>
+      <code>DeepStream</code> <code>YOLOv11</code> <code>ArcFace</code> <code>TensorRT</code> <code>Qdrant</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/NhanNHSE/Drink-Scan-Deepstream">🥤 Drink-Scan</a></h3>

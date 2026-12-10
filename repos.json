@@ -30,18 +30,20 @@
         "docker"
       ]
     },
-    "Attendance-AI": {
-      "description": "Face-recognition attendance engine for edge devices: RTSP cameras, YOLOv5-Face + ArcFace on ONNX Runtime GPU, Qdrant vector search and Redis Streams workers.",
+    "Attendance-AI-DeepStream": {
+      "description": "Face-recognition attendance on NVIDIA Jetson: YOLOv11n-face + ArcFace as TensorRT FP16 models in one DeepStream pipeline, NvDCF tracking, Qdrant matching and Redis Streams events.",
       "topics": [
+        "deepstream",
         "face-recognition",
+        "yolov11",
         "arcface",
-        "insightface",
-        "onnxruntime",
+        "tensorrt",
         "jetson",
         "edge-ai",
+        "computer-vision",
         "qdrant",
         "redis-streams",
-        "fastapi"
+        "attendance-system"
       ]
     },
     "Drink-Scan-Deepstream": {

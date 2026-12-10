@@ -1,0 +1,28 @@
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+.vscode/
+.agent/
+
+qdrant_data/*
+
+# Model binaries (large files)
+*.onnx
+*.engine
+*.plan
+*.whl
+*.pth
+*.pt
+*.trt
+
+# Built locally from DeepStream-Yolo
+*.so
+
+# Personal data and site config: never commit
+test_faces/
+src/configs/cameras.json
